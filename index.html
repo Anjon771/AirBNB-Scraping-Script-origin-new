@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Burnt | Toast, a little late</title>
+<meta name="description" content="A toast shop page. Scrape a black toast clean as you scroll, and see how much toast is left.">
+<link rel="icon" href="img/bla.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Burnt</a>
+  <nav aria-label="Main"><a href="#make">Scrape</a><a href="#menu">Kitchen</a><a href="#about">Uncle Ash</a><a href="#find">Smoke</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="tb" aria-hidden="true"></div>
+  <h1><span><i>Nearly</i></span> <span><i>ready!</i></span></h1>
+  <div class="pr"><svg viewBox="0 0 640 600" role="img" aria-label="Two black slices of toast jumping out of a red toaster"><g class="t1"><g transform="translate(90 40) rotate(-6 150 150) scale(.68)"><path d="M80 150Q40 130 60 90Q90 50 200 50T340 90Q360 130 320 150V330Q320 350 300 350H100Q80 350 80 330Z" fill="#120d0b"/><path d="M104 144Q76 122 88 100Q110 76 200 76T312 100Q324 122 296 144V326H104Z" fill="#2b211d"/></g></g><g class="t2"><g transform="translate(290 10) rotate(8 150 150) scale(.68)"><path d="M80 150Q40 130 60 90Q90 50 200 50T340 90Q360 130 320 150V330Q320 350 300 350H100Q80 350 80 330Z" fill="#120d0b"/><path d="M104 144Q76 122 88 100Q110 76 200 76T312 100Q324 122 296 144V326H104Z" fill="#2b211d"/></g></g><path d="M50 330Q50 270 110 270H530Q590 270 590 330V560H50Z" fill="#e4452f"/><path d="M110 270H530Q560 270 574 288H66Q80 270 110 270Z" fill="#120d0b"/><path d="M50 520H590V560H50Z" fill="#a82515"/><path d="M590 370H630V400H590Z" fill="#2b211d"/><circle cx="140" cy="430" r="36" fill="#fff"/><path d="M140 430L162 410" stroke="#2b211d" stroke-width="10" stroke-linecap="round"/><path d="M230 420Q320 480 420 410" stroke="#fff" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M90 560H150V584H90ZM490 560H550V584H490Z" fill="#2b211d"/></svg></div>
+  <div class="say"><p>We make toast. Then we talk on the phone. Then we make it better with a knife.</p><a class="btn" href="#menu">Scrape it</a></div>
+</div></section>
+
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><defs><clipPath id="cto"><rect width="600" height="600" rx="40"/></clipPath></defs><g clip-path="url(#cto)"><rect width="600" height="600" fill="#9fdcc9"/><path d="M0 470H600V600H0Z" fill="#fff"/><path d="M0 470H600V486H0Z" fill="#d5ece4"/><ellipse cx="300" cy="500" rx="220" ry="40" fill="#e4452f"/><ellipse cx="300" cy="492" rx="196" ry="30" fill="#ff7a5c"/><g id="cr" fill="#2b211d"></g><g id="tt"><g transform="translate(-200 -350)"><path d="M80 150Q40 130 60 90Q90 50 200 50T340 90Q360 130 320 150V330Q320 350 300 350H100Q80 350 80 330Z" fill="#b9692b"/><path d="M104 144Q76 122 88 100Q110 76 200 76T312 100Q324 122 296 144V326H104Z" fill="#ffd78a"/><clipPath id="tk"><path id="tp" d="M0 0H400V400H0Z"/></clipPath><g clip-path="url(#tk)"><path d="M80 150Q40 130 60 90Q90 50 200 50T340 90Q360 130 320 150V330Q320 350 300 350H100Q80 350 80 330Z" fill="#120d0b"/><path d="M104 144Q76 122 88 100Q110 76 200 76T312 100Q324 122 296 144V326H104Z" fill="#2b211d"/></g><path id="bu" d="M150 160Q190 130 240 150T270 220Q230 260 180 240T150 160Z" fill="#fff0a0"/></g></g><g id="fa" fill="#2b211d"></g><g id="sm" fill="none" stroke="#7d8f8a" stroke-width="16" stroke-linecap="round"><path d="M230 90Q200 60 230 30T220-30M310 80Q280 50 310 20T300-40M390 90Q360 60 390 30T380-30"/></g><g id="kn"><path d="M-14-26H190Q196 30-14 26Z" fill="#c7d3da"/><path d="M184-28H330Q346 0 330 28H184Z" fill="#6b4de0"/><circle cx="224" r="7" fill="#fff"/><circle cx="290" r="7" fill="#fff"/></g></g></svg></div>
+  <div><h2>Save the toast</h2><ol id="steps">
+    <li><h3>It is ready</h3><p>It has been ready for a while.</p></li>
+    <li><h3>Just the top</h3><p>A little black here. A little black there.</p></li>
+    <li><h3>Just a bit more</h3><p>Do not stop now. There is a good toast in there.</p></li>
+    <li><h3>There it is</h3><p>Clean, golden, and one bite. Would you like butter?</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">In our kitchen</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Uncle Ash can cook</h2><p class="rise">Uncle Ash has one toaster with six numbers on it. Six is for black. So are one, two, three, four and five.</p><p class="rise">He says a good toast should make a noise when you put it down.</p></div>
+  <div class="pic2 rise"><img src="img/bel.webp" alt="A yellow smoke bell" width="548" height="488" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/jam.webp" alt="A jar of cherry jam" width="406" height="498" loading="lazy"></div>
+  <div><h2 class="rise">Is it a fire?</h2><p class="rise">No. It is breakfast. If the toast is on fire, it is a fire. If the curtain is on fire, it is not our toast.</p><p class="rise"><a class="btn" href="#menu">Get more jam</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(26vw,416px)"><span style="--i:0">C</span><span style="--i:1">r</span><span style="--i:2">u</span><span style="--i:3">n</span><span style="--i:4">c</span><span style="--i:5">h</span></p><div class="wrap foot"><p>Open a window, please.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
+</html>
